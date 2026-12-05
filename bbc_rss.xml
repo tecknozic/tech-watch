@@ -9,17 +9,25 @@
             <link>https://www.bbc.co.uk/news/technology</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 19:56:22 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 04:47:04 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/technology/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
         <item>
+            <title><![CDATA[The biggest revelations of Jensen Huang's week in Washington]]></title>
+            <description><![CDATA[The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw1l0r63np6qo#0</guid>
+            <pubDate>Sat, 05 Dec 2026 02:08:26 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Nvidia shares tumble and US markets slide on ongoing AI concerns]]></title>
             <description><![CDATA[Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqgm340l8x41o#0</guid>
-            <pubDate>Fri, 04 Dec 2026 18:33:59 GMT</pubDate>
+            <pubDate>Fri, 04 Dec 2026 21:14:42 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"/>
         </item>
         <item>
@@ -61,14 +69,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwn70dlxn31vo#0</guid>
             <pubDate>Fri, 04 Dec 2026 00:14:54 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The biggest revelations of Jensen Huang's week in Washington]]></title>
-            <description><![CDATA[The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw1l0r63np6qo#0</guid>
-            <pubDate>Thu, 03 Dec 2026 22:51:27 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg"/>
         </item>
         <item>
             <title><![CDATA[China seeks to regulate relationships between humans and robots]]></title>
@@ -152,6 +152,14 @@
         </item>
         <item>
             <title><![CDATA[Tech Now]]></title>
+            <description><![CDATA[The high-altitude balloons being deployed to power more accurate weather forecasts.]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0035ckw#3</guid>
+            <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0prgqkm.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Now]]></title>
             <description><![CDATA[Ammie Sekhon looks at robotics that could one day help spacecraft act independently.]]></description>
             <link>https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m00353dd#3</guid>
@@ -173,14 +181,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0034hf1#3</guid>
             <pubDate>Sat, 14 Nov 2026 01:00:00 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pmwlpj.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Tech Now]]></title>
-            <description><![CDATA[Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.]]></description>
-            <link>https://www.bbc.co.uk/iplayer/episode/m0032yng?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0032yng#3</guid>
-            <pubDate>Sat, 10 Oct 2026 01:00:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pfw9y5.jpg"/>
         </item>
     </channel>
 </rss>
