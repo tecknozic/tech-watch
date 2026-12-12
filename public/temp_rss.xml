@@ -9,11 +9,19 @@
             <link>https://www.bbc.co.uk/news/technology</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 22:28:53 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 12:31:28 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/technology/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Ryanair and Jet2 hit by data breach on 575,000 passengers]]></title>
+            <description><![CDATA[Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwgkl47djn35o#0</guid>
+            <pubDate>Sat, 12 Dec 2026 11:14:55 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"/>
+        </item>
         <item>
             <title><![CDATA[Jensen Huang was unsure if he had security clearance. How is that possible?]]></title>
             <description><![CDATA[The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.]]></description>
@@ -21,14 +29,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#0</guid>
             <pubDate>Fri, 11 Dec 2026 21:49:15 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ryanair reports data breach, affecting half a million passengers]]></title>
-            <description><![CDATA[UK sales platform Gumtree also reported a "cyber-security incident" affecting private customer information.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwgkl47djn35o#0</guid>
-            <pubDate>Fri, 11 Dec 2026 21:22:27 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"/>
         </item>
         <item>
             <title><![CDATA[Harry, Meghan and ex-PMs' passports appear to have been exposed in breach]]></title>
@@ -152,6 +152,14 @@
         </item>
         <item>
             <title><![CDATA[Tech Now]]></title>
+            <description><![CDATA[Adrienne Murray is in Finland to see how tech is helping reindeer herders.]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0035nh5#3</guid>
+            <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0psqx7s.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Now]]></title>
             <description><![CDATA[The high-altitude balloons being deployed to power more accurate weather forecasts.]]></description>
             <link>https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0035ckw#3</guid>
@@ -173,14 +181,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0034tjc#3</guid>
             <pubDate>Sat, 21 Nov 2026 01:00:00 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pp14ps.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Tech Now]]></title>
-            <description><![CDATA[Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.]]></description>
-            <link>https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0034hf1#3</guid>
-            <pubDate>Sat, 14 Nov 2026 01:00:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pmwlpj.jpg"/>
         </item>
     
 <item>
@@ -949,7 +949,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/perplexity-ai-la-nouvelle-ere-de-la-recherche-intelligente</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sat, 05 Dec 2026 23:28:58 GMT</pubDate>
+  <pubDate>Fri, 04 Dec 2026 22:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de6233f76527bd9ee4e1_IA%20_%20Perplexity%20AI%20_%20la%20nouvelle%20e%CC%80re%20de%20la%20recherche%20intelligente.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de6233f76527bd9ee4e1_IA%20_%20Perplexity%20AI%20_%20la%20nouvelle%20e%CC%80re%20de%20la%20recherche%20intelligente.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de6233f76527bd9ee4e1_IA%20_%20Perplexity%20AI%20_%20la%20nouvelle%20e%CC%80re%20de%20la%20recherche%20intelligente.avif" /> ]]></content:encoded>
@@ -958,7 +958,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/agent-ia-classement</link>
   <description><![CDATA[]]></description>
-  <pubDate>Mon, 07 Dec 2026 08:28:58 GMT</pubDate>
+  <pubDate>Fri, 04 Dec 2026 07:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bd4f202eb5467eabe3de_IA%20_%20Meilleurs%20agents%20IA%20_%20Notre%20classement.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bd4f202eb5467eabe3de_IA%20_%20Meilleurs%20agents%20IA%20_%20Notre%20classement.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bd4f202eb5467eabe3de_IA%20_%20Meilleurs%20agents%20IA%20_%20Notre%20classement.avif" /> ]]></content:encoded>
@@ -967,7 +967,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/certification-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 04 Dec 2026 17:28:58 GMT</pubDate>
+  <pubDate>Sat, 12 Dec 2026 12:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ad0cb954ff77486e6fb1a7d_certification-ia-comment-obtenir-une-certification.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ad0cb954ff77486e6fb1a7d_certification-ia-comment-obtenir-une-certification.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ad0cb954ff77486e6fb1a7d_certification-ia-comment-obtenir-une-certification.avif" /> ]]></content:encoded>
@@ -976,7 +976,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/jev-ai-guide-complet</link>
   <description><![CDATA[]]></description>
-  <pubDate>Thu, 10 Dec 2026 11:28:58 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 19:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6acccdaa8a003b653c189626_Jev-ai-system-one-model-typesafe-api-prix-limites.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6acccdaa8a003b653c189626_Jev-ai-system-one-model-typesafe-api-prix-limites.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6acccdaa8a003b653c189626_Jev-ai-system-one-model-typesafe-api-prix-limites.avif" /> ]]></content:encoded>
@@ -985,7 +985,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/meta-muse-ai</link>
   <description><![CDATA[]]></description>
-  <pubDate>Thu, 10 Dec 2026 09:28:58 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 16:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ac4b34662182032a69f60a2_Muse%20AI%20-%20Agent%20IA%20personnel%20de%20Meta.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ac4b34662182032a69f60a2_Muse%20AI%20-%20Agent%20IA%20personnel%20de%20Meta.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ac4b34662182032a69f60a2_Muse%20AI%20-%20Agent%20IA%20personnel%20de%20Meta.avif" /> ]]></content:encoded>
@@ -994,7 +994,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/world-models</link>
   <description><![CDATA[]]></description>
-  <pubDate>Thu, 10 Dec 2026 08:28:58 GMT</pubDate>
+  <pubDate>Thu, 03 Dec 2026 06:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9577fd3d11fcd45a4c02_D%C3%A9couvrez%20tout%20sur%20les%20world%20models%20%20d%C3%A9finition%20usages%20concrets.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9577fd3d11fcd45a4c02_D%C3%A9couvrez%20tout%20sur%20les%20world%20models%20%20d%C3%A9finition%20usages%20concrets.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9577fd3d11fcd45a4c02_D%C3%A9couvrez%20tout%20sur%20les%20world%20models%20%20d%C3%A9finition%20usages%20concrets.avif" /> ]]></content:encoded>
@@ -1003,7 +1003,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/humaniser-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 06 Dec 2026 01:28:58 GMT</pubDate>
+  <pubDate>Tue, 08 Dec 2026 21:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9ef26896a776a8bee6d7_comment%20rendre%20un%20texte%20g%C3%A9n%C3%A9r%C3%A9%20par%20IA%20plus%20humain.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9ef26896a776a8bee6d7_comment%20rendre%20un%20texte%20g%C3%A9n%C3%A9r%C3%A9%20par%20IA%20plus%20humain.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9ef26896a776a8bee6d7_comment%20rendre%20un%20texte%20g%C3%A9n%C3%A9r%C3%A9%20par%20IA%20plus%20humain.avif" /> ]]></content:encoded>
@@ -1012,7 +1012,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/certifications-marketing-digital</link>
   <description><![CDATA[]]></description>
-  <pubDate>Thu, 10 Dec 2026 05:28:58 GMT</pubDate>
+  <pubDate>Fri, 04 Dec 2026 10:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a9938181b4fae54aaf713dd_Certificat%20marketing%20digital%20%20la%20certification%20e%CC%81ligible%20CPF.png" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a9938181b4fae54aaf713dd_Certificat%20marketing%20digital%20%20la%20certification%20e%CC%81ligible%20CPF.png" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a9938181b4fae54aaf713dd_Certificat%20marketing%20digital%20%20la%20certification%20e%CC%81ligible%20CPF.png" /> ]]></content:encoded>
@@ -1021,7 +1021,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/ai-act</link>
   <description><![CDATA[]]></description>
-  <pubDate>Wed, 02 Dec 2026 04:28:58 GMT</pubDate>
+  <pubDate>Sun, 06 Dec 2026 00:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a7c2b517d737817c001f274_AI-Act-ce-qui-change-pour-entreprises-salaries-createurs-de-contenus.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a7c2b517d737817c001f274_AI-Act-ce-qui-change-pour-entreprises-salaries-createurs-de-contenus.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a7c2b517d737817c001f274_AI-Act-ce-qui-change-pour-entreprises-salaries-createurs-de-contenus.avif" /> ]]></content:encoded>
@@ -1030,7 +1030,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/geo-generative-engine-optimization</link>
   <description><![CDATA[]]></description>
-  <pubDate>Thu, 10 Dec 2026 19:28:58 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 11:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6abd230ca4ba29084c6a97b5_Blog%20image%20(6).png" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6abd230ca4ba29084c6a97b5_Blog%20image%20(6).png" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6abd230ca4ba29084c6a97b5_Blog%20image%20(6).png" /> ]]></content:encoded>
@@ -1039,7 +1039,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/skills-claude</link>
   <description><![CDATA[]]></description>
-  <pubDate>Thu, 10 Dec 2026 03:28:58 GMT</pubDate>
+  <pubDate>Fri, 04 Dec 2026 23:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ab3d3a080b4731f8cd93e9b_skills-claude.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ab3d3a080b4731f8cd93e9b_skills-claude.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ab3d3a080b4731f8cd93e9b_skills-claude.avif" /> ]]></content:encoded>
@@ -1048,7 +1048,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/aeo</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 04 Dec 2026 15:28:58 GMT</pubDate>
+  <pubDate>Sat, 12 Dec 2026 06:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aaa9058e7318b5aa1fc0332_comment-optimiser-AEO.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aaa9058e7318b5aa1fc0332_comment-optimiser-AEO.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aaa9058e7318b5aa1fc0332_comment-optimiser-AEO.avif" /> ]]></content:encoded>
@@ -1057,7 +1057,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/sora-ai-le-nouveau-generateur-de-video-d-open-ai</link>
   <description><![CDATA[]]></description>
-  <pubDate>Mon, 07 Dec 2026 08:28:58 GMT</pubDate>
+  <pubDate>Thu, 03 Dec 2026 08:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12d57f14433489b86fd66b_IA%20_%20Sora%20AI%2C%20le%20ge%CC%81ne%CC%81rateur%20de%20vide%CC%81o%20d%E2%80%99OpenAI%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12d57f14433489b86fd66b_IA%20_%20Sora%20AI%2C%20le%20ge%CC%81ne%CC%81rateur%20de%20vide%CC%81o%20d%E2%80%99OpenAI%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12d57f14433489b86fd66b_IA%20_%20Sora%20AI%2C%20le%20ge%CC%81ne%CC%81rateur%20de%20vide%CC%81o%20d%E2%80%99OpenAI%20en%202026.avif" /> ]]></content:encoded>
@@ -1066,7 +1066,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/mistral-vs-chatgpt</link>
   <description><![CDATA[]]></description>
-  <pubDate>Mon, 07 Dec 2026 13:28:58 GMT</pubDate>
+  <pubDate>Fri, 11 Dec 2026 11:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df90042dd3ec7fdf2067_IA%20_%20Mistral%20vs%20ChatGPT%20-%20Le%20match%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df90042dd3ec7fdf2067_IA%20_%20Mistral%20vs%20ChatGPT%20-%20Le%20match%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df90042dd3ec7fdf2067_IA%20_%20Mistral%20vs%20ChatGPT%20-%20Le%20match%20en%202026.avif" /> ]]></content:encoded>
@@ -1075,7 +1075,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/comparateur-dia-choisissez-intelligemment</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 11 Dec 2026 19:28:58 GMT</pubDate>
+  <pubDate>Sat, 05 Dec 2026 06:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ba3362aa4a5227be16b4_IA%20_%20Comparateur%20d%27IA%20_%20Choisissez%20intelligemment%20votre%20outil%20IA.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ba3362aa4a5227be16b4_IA%20_%20Comparateur%20d%27IA%20_%20Choisissez%20intelligemment%20votre%20outil%20IA.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ba3362aa4a5227be16b4_IA%20_%20Comparateur%20d%27IA%20_%20Choisissez%20intelligemment%20votre%20outil%20IA.avif" /> ]]></content:encoded>
@@ -1084,7 +1084,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/classement-generation-image-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 11 Dec 2026 20:28:58 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 15:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bb3262aa4a5227be6558_IA%20_%20Ge%CC%81ne%CC%81rer%20une%20image%20avec%20l%27IA%20_%20Liste%20des%20meilleurs%20outils.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bb3262aa4a5227be6558_IA%20_%20Ge%CC%81ne%CC%81rer%20une%20image%20avec%20l%27IA%20_%20Liste%20des%20meilleurs%20outils.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bb3262aa4a5227be6558_IA%20_%20Ge%CC%81ne%CC%81rer%20une%20image%20avec%20l%27IA%20_%20Liste%20des%20meilleurs%20outils.avif" /> ]]></content:encoded>
@@ -1093,7 +1093,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/formation-claude-code</link>
   <description><![CDATA[]]></description>
-  <pubDate>Tue, 08 Dec 2026 22:28:58 GMT</pubDate>
+  <pubDate>Fri, 04 Dec 2026 20:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b0563d41fc07e012fa729f7_IA%20_%20Formation%20Claude%20Code%20(Anthropic).avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b0563d41fc07e012fa729f7_IA%20_%20Formation%20Claude%20Code%20(Anthropic).avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b0563d41fc07e012fa729f7_IA%20_%20Formation%20Claude%20Code%20(Anthropic).avif" /> ]]></content:encoded>
@@ -1102,7 +1102,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/quel-outil-en-ligne-creer-site-sans-coder</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 04 Dec 2026 15:28:58 GMT</pubDate>
+  <pubDate>Sat, 12 Dec 2026 12:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12ddae7fbd9bbe5c12fa68_No-Code%20_%20Quel%20outil%20en%20ligne%20pour%20cre%CC%81er%20mon%20site%20facilement%20sans%20coder%20_.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12ddae7fbd9bbe5c12fa68_No-Code%20_%20Quel%20outil%20en%20ligne%20pour%20cre%CC%81er%20mon%20site%20facilement%20sans%20coder%20_.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12ddae7fbd9bbe5c12fa68_No-Code%20_%20Quel%20outil%20en%20ligne%20pour%20cre%CC%81er%20mon%20site%20facilement%20sans%20coder%20_.avif" /> ]]></content:encoded>
@@ -1111,7 +1111,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/podcasts-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Mon, 07 Dec 2026 05:28:58 GMT</pubDate>
+  <pubDate>Fri, 04 Dec 2026 03:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de192ba4df9411f32f69_IA%20_%20Top%2010%20des%20meilleurs%20podcasts%20IA%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de192ba4df9411f32f69_IA%20_%20Top%2010%20des%20meilleurs%20podcasts%20IA%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de192ba4df9411f32f69_IA%20_%20Top%2010%20des%20meilleurs%20podcasts%20IA%20en%202026.avif" /> ]]></content:encoded>
@@ -1120,7 +1120,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/notebooklm-des-notes-intelligentes-pour-un-travail-plus-efficace</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 11 Dec 2026 17:28:58 GMT</pubDate>
+  <pubDate>Sat, 05 Dec 2026 19:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df255ae28dfaca9ed92c_IA%20_%20NotebookLM%20_%20Des%20notes%20intelligentes%20pour%20un%20travail%20plus%20efficace.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df255ae28dfaca9ed92c_IA%20_%20NotebookLM%20_%20Des%20notes%20intelligentes%20pour%20un%20travail%20plus%20efficace.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df255ae28dfaca9ed92c_IA%20_%20NotebookLM%20_%20Des%20notes%20intelligentes%20pour%20un%20travail%20plus%20efficace.avif" /> ]]></content:encoded>
@@ -1129,7 +1129,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/meilleurs-outils-ia-developpeurs</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sat, 05 Dec 2026 03:28:58 GMT</pubDate>
+  <pubDate>Thu, 03 Dec 2026 12:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a2710dbf235797edb3d9_IA%20_%20Meilleurs%20outils%20IA%20pour%20les%20de%CC%81veloppeurs%20_%20Notre%20classement%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a2710dbf235797edb3d9_IA%20_%20Meilleurs%20outils%20IA%20pour%20les%20de%CC%81veloppeurs%20_%20Notre%20classement%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a2710dbf235797edb3d9_IA%20_%20Meilleurs%20outils%20IA%20pour%20les%20de%CC%81veloppeurs%20_%20Notre%20classement%20en%202026.avif" /> ]]></content:encoded>
@@ -1138,7 +1138,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/les-meilleurs-outils-no-code-open-source-en-2024</link>
   <description><![CDATA[]]></description>
-  <pubDate>Wed, 09 Dec 2026 00:28:58 GMT</pubDate>
+  <pubDate>Sat, 05 Dec 2026 03:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a64c0aef607022f7b915_No-Code%20_%20Les%20meilleurs%20outils%20No-Code%20open%20source%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a64c0aef607022f7b915_No-Code%20_%20Les%20meilleurs%20outils%20No-Code%20open%20source%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a64c0aef607022f7b915_No-Code%20_%20Les%20meilleurs%20outils%20No-Code%20open%20source%20en%202026.avif" /> ]]></content:encoded>
@@ -1147,7 +1147,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/8-outils-dintelligence-artificielle-qui-revolutionnent-la-traduction-2025</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 06 Dec 2026 02:28:58 GMT</pubDate>
+  <pubDate>Thu, 03 Dec 2026 03:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bdb8202eb5467eac108a_IA%20_%2011%20outils%20d%27intelligence%20artificielle%20qui%20re%CC%81volutionnent%20la%20traduction.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bdb8202eb5467eac108a_IA%20_%2011%20outils%20d%27intelligence%20artificielle%20qui%20re%CC%81volutionnent%20la%20traduction.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bdb8202eb5467eac108a_IA%20_%2011%20outils%20d%27intelligence%20artificielle%20qui%20re%CC%81volutionnent%20la%20traduction.avif" /> ]]></content:encoded>
@@ -1156,7 +1156,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/top-5-des-meilleurs-outils-pour-utiliser-lintelligence-artificielle-gratuitement</link>
   <description><![CDATA[]]></description>
-  <pubDate>Wed, 02 Dec 2026 10:28:58 GMT</pubDate>
+  <pubDate>Sun, 06 Dec 2026 23:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b056b576fde0fb155726bba_IA%20_%20Meilleurs%20outils%20d%27intelligence%20artificielle%20gratuits%20_%20Notre%20top%206.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b056b576fde0fb155726bba_IA%20_%20Meilleurs%20outils%20d%27intelligence%20artificielle%20gratuits%20_%20Notre%20top%206.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b056b576fde0fb155726bba_IA%20_%20Meilleurs%20outils%20d%27intelligence%20artificielle%20gratuits%20_%20Notre%20top%206.avif" /> ]]></content:encoded>
@@ -1165,7 +1165,7 @@
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/reconversion-ia---bonne-ou-mauvaise-idee</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 11 Dec 2026 17:28:58 GMT</pubDate>
+  <pubDate>Wed, 02 Dec 2026 22:31:38 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12dcf0308d82eedc4bc250_IA%20_%20Reconversion%20IA%20_%20bonne%20ou%20mauvaise%20ide%CC%81e%20_.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12dcf0308d82eedc4bc250_IA%20_%20Reconversion%20IA%20_%20bonne%20ou%20mauvaise%20ide%CC%81e%20_.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12dcf0308d82eedc4bc250_IA%20_%20Reconversion%20IA%20_%20bonne%20ou%20mauvaise%20ide%CC%81e%20_.avif" /> ]]></content:encoded>
@@ -1540,40 +1540,49 @@
   <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2026/11/visuel-boomi-pour-les-3-articles-150x159.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[Rocket School lance une formation à l’IA pour les professionnels du droit]]></title>
-  <link>https://www.ia-news.fr/rocket-school-lance-une-formation-a-lia-pour-les-professionnels-du-droit/</link>
+  <title><![CDATA[Pega mise sur l’IA pour tourner la page de Lotus Notes]]></title>
+  <link>https://www.ia-news.fr/pega-mise-sur-lia-pour-tourner-la-page-de-lotus-notes/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2024/01/rocket-school-150x79.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2024/01/rocket-school-150x79.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2024/01/rocket-school-150x79.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2025/10/ai-ia-digital-generique-donnees-2025-01-04-150x79.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2025/10/ai-ia-digital-generique-donnees-2025-01-04-150x79.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2025/10/ai-ia-digital-generique-donnees-2025-01-04-150x79.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[Le nouvel OCR d&rsquo;Expensya continue d&rsquo;évoluer et maintenant se base sur Azure OpenAI]]></title>
-  <link>https://www.ia-news.fr/le-nouvel-ocr-dexpensya-continue-devoluer-et-maintenant-se-base-sur-azure-openai/</link>
+  <title><![CDATA[diago déploie sa solution dans le réseau Stellantis]]></title>
+  <link>https://www.ia-news.fr/diago-deploie-sa-solution-dans-le-reseau-stellantis/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2023/07/expensya-nouvel-ocr-open-ia-150x79.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2023/07/expensya-nouvel-ocr-open-ia-150x79.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2023/07/expensya-nouvel-ocr-open-ia-150x79.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2021/11/futuristic-digital-generated-motion-abstract-matrix-cyber-environment-big-data-analytic-artificial_t20_lLL0g2-150x84.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2021/11/futuristic-digital-generated-motion-abstract-matrix-cyber-environment-big-data-analytic-artificial_t20_lLL0g2-150x84.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2021/11/futuristic-digital-generated-motion-abstract-matrix-cyber-environment-big-data-analytic-artificial_t20_lLL0g2-150x84.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[Databricks va investir plus de 300 millions de dollars en France]]></title>
-  <link>https://www.ia-news.fr/databricks-va-investir-plus-de-300-millions-de-dollars-en-france/</link>
+  <title><![CDATA[Limova met l’IA au service des entrepreneurs]]></title>
+  <link>https://www.ia-news.fr/limova-met-lia-au-service-des-entrepreneurs/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2025/06/Croissance-courbe-evolution-progression-graphique-expension-06-150x79.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2025/06/Croissance-courbe-evolution-progression-graphique-expension-06-150x79.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2025/06/Croissance-courbe-evolution-progression-graphique-expension-06-150x79.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2024/03/Intelligence-artificielle-IA-AI-17-150x79.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2024/03/Intelligence-artificielle-IA-AI-17-150x79.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2024/03/Intelligence-artificielle-IA-AI-17-150x79.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[Adoption de l’IA dans les entreprises européennes : lancement de l’Institut Xenia]]></title>
-  <link>https://www.ia-news.fr/adoption-de-lia-dans-les-entreprises-europeennes-lancement-de-linstitut-xenia/</link>
+  <title><![CDATA[SetRecord.ai ouvre un programme de six mois pour mesurer et corriger ce que les IA affirment sur les entreprises]]></title>
+  <link>https://www.ia-news.fr/setrecord-ai-ouvre-un-programme-de-six-mois-pour-mesurer-et-corriger-ce-que-les-ia-affirment-sur-les-entreprises/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2025/03/Informatique-parc-itam-itsm-150x79.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2025/03/Informatique-parc-itam-itsm-150x79.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2025/03/Informatique-parc-itam-itsm-150x79.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2021/10/business-man-12-150x75.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2021/10/business-man-12-150x75.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2021/10/business-man-12-150x75.jpg" /> <p></p>]]></content:encoded>
+</item>
+<item>
+  <title><![CDATA[RockFi dote ses conseillers privés d’un agent IA pour un suivi  patrimonial sur mesure et proactif]]></title>
+  <link>https://www.ia-news.fr/rockfi-dote-ses-conseillers-prives-dun-agent-ia-pour-un-suivi-patrimonial-sur-mesure-et-proactif/</link>
+  <description><![CDATA[]]></description>
+  <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2026/03/Intelligence-artificielle-IA-AI-10-150x79.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2026/03/Intelligence-artificielle-IA-AI-10-150x79.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2026/03/Intelligence-artificielle-IA-AI-10-150x79.jpg" /> <p></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
