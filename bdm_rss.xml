@@ -1777,7 +1777,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			<label for="hwh-modal-website" aria-hidden="true">Site web</label>
 			<input type="text" id="hwh-modal-website" name="website" tabindex="-1" autocomplete="off" data-form-type="other" value="" aria-hidden="true">
 		</div>
-		<input type="hidden" name="hwh_form_ts" value="1797525522|8b5e6d612cb2b1cf6595c792d3a847ddd7895137ecbcec40183303c1bb2b1244">
+		<input type="hidden" name="hwh_form_ts" value="1797539947|4693550b3a30b4fa4122e0cbd48a92438798cb5ebf5a07274401b59cf2eff723">
 		<input type="hidden" name="redirect_to" id="hwh-modal-redirect" value="">
 
 		<!-- User-not-found notice: shown by JS when email does not match any account. -->
@@ -2030,7 +2030,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			<label for="hwh-forgot-website">Site web</label>
 			<input type="text" id="hwh-forgot-website" name="website" tabindex="-1" autocomplete="off" data-form-type="other" value="">
 		</div>
-		<input type="hidden" name="hwh_form_ts" value="1797525522|8b5e6d612cb2b1cf6595c792d3a847ddd7895137ecbcec40183303c1bb2b1244">
+		<input type="hidden" name="hwh_form_ts" value="1797539947|4693550b3a30b4fa4122e0cbd48a92438798cb5ebf5a07274401b59cf2eff723">
 
 		<div class="hwh-group">
 			<label for="hwh-modal-forgot-email" class="form-label">
