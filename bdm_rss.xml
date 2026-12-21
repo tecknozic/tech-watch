@@ -1566,7 +1566,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="footer-nl" data-hwh-push-zone="footer">
 			<div data-hwh-push="nl">
 				
-<section class="newsletter-container bg-green ">
+<section class="newsletter-container bg-blue100 ">
 	<div class="container-fluid">
 		<div class="corde d-flex">  
 
@@ -1583,7 +1583,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<div class="input-div d-flex">
 						<input type="hidden" name="cord_theme" value="Club">
 						<input type="hidden" name="cord_title" value="70 000 pros sont déjà abonnés">
-						<input type="hidden" name="cord_bg_color" value="bg-green">
+						<input type="hidden" name="cord_bg_color" value="bg-blue100">
 						<input type="email" id="address-footer" name="address" placeholder="Votre email" data-default="Votre email" class="email" autocomplete="off">
 						<label for="address-footer" class="screen-reader-text">Votre email</label>
 												<input type="email" id="address-confirm-footer" name="address-confirm" placeholder="Confirmez votre email" data-default="Confirmez votre email" class="address address-confirm">
@@ -1777,7 +1777,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			<label for="hwh-modal-website" aria-hidden="true">Site web</label>
 			<input type="text" id="hwh-modal-website" name="website" tabindex="-1" autocomplete="off" data-form-type="other" value="" aria-hidden="true">
 		</div>
-		<input type="hidden" name="hwh_form_ts" value="1797859819|b3c29d3d88a9ff45daa1a70d52f90ec37e04789b103319341a551e4b1fcb8a09">
+		<input type="hidden" name="hwh_form_ts" value="1797895899|60046102707ce516170d17be97f344a75d082ec555de33f4d147dee3212021f2">
 		<input type="hidden" name="redirect_to" id="hwh-modal-redirect" value="">
 
 		<!-- User-not-found notice: shown by JS when email does not match any account. -->
@@ -2030,7 +2030,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			<label for="hwh-forgot-website">Site web</label>
 			<input type="text" id="hwh-forgot-website" name="website" tabindex="-1" autocomplete="off" data-form-type="other" value="">
 		</div>
-		<input type="hidden" name="hwh_form_ts" value="1797859819|b3c29d3d88a9ff45daa1a70d52f90ec37e04789b103319341a551e4b1fcb8a09">
+		<input type="hidden" name="hwh_form_ts" value="1797895899|60046102707ce516170d17be97f344a75d082ec555de33f4d147dee3212021f2">
 
 		<div class="hwh-group">
 			<label for="hwh-modal-forgot-email" class="form-label">
