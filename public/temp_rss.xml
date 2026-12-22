@@ -9,11 +9,27 @@
             <link>https://www.bbc.co.uk/news/technology</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 04:26:56 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 13:00:36 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/technology/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Major Xbox outage stops some gamers from logging in and playing games]]></title>
+            <description><![CDATA[Xbox said it was investigating and "working to get things back to normal as soon as possible".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#0</guid>
+            <pubDate>Tue, 22 Dec 2026 12:44:31 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[FTC sues Roblox and its CEO for 'empty promises' over child safety claims]]></title>
+            <description><![CDATA[The US federal agency is accusing the gaming platform of prioritising revenue over child safety.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#0</guid>
+            <pubDate>Tue, 22 Dec 2026 11:56:42 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"/>
+        </item>
         <item>
             <title><![CDATA[US passes bill to ban prediction market bets on death and war]]></title>
             <description><![CDATA[Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.]]></description>
@@ -101,22 +117,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr15ee24ll50o#0</guid>
             <pubDate>Fri, 18 Dec 2026 02:13:28 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Amazon versus Walmart – the race for faster delivery]]></title>
-            <description><![CDATA[The two retail giants are investing billions of dollars in speeding up delivery. Who will win?]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#0</guid>
-            <pubDate>Fri, 18 Dec 2026 00:02:50 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing]]></title>
-            <description><![CDATA[The US commerce secretary said senators were citing "fake news" while one Republican told him: "You're hurting your country."]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0</guid>
-            <pubDate>Thu, 17 Dec 2026 23:22:33 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"/>
         </item>
         <item>
             <title><![CDATA[Tech Life]]></title>
@@ -536,7 +536,7 @@
 		
 			</item>
 <item><title><![CDATA[New in n8n Agents: Guardrails]]></title><description><![CDATA[<p>Every agent prompt has had a line like this somewhere: &#x201c;Never share customer email addresses.&#x201d; &#x201c;Don&#x2019;t make refunds over &#x24;100.&#x201d; &#x201c;Stay on topic.&#x201d;</p><p>Most of the time, the model listens. But &#x201c;most of the time&#x201d; isn&#x2019;t good</p>]]></description><link>https://blog.n8n.io/new-in-n8n-agents-guardrails/</link><guid isPermaLink="false">6b23d1f30abf040001cfb187</guid><dc:creator><![CDATA[Paul Gordon, n8n]]></dc:creator><pubDate>Fri, 18 Dec 2026 16:04:34 GMT</pubDate><media:content url="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/Update_n8nAgents_Guardrails-BlogHeader.jpg" medium="image"/><content:encoded><![CDATA[<img src="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/Update_n8nAgents_Guardrails-BlogHeader.jpg" alt="New in n8n Agents: Guardrails"><p>Every agent prompt has had a line like this somewhere: &#x201c;Never share customer email addresses.&#x201d; &#x201c;Don&#x2019;t make refunds over &#x24;100.&#x201d; &#x201c;Stay on topic.&#x201d;</p><p>Most of the time, the model listens. But &#x201c;most of the time&#x201d; isn&#x2019;t good enough once an agent is updating your CRM, messaging customers or calling a payment API. Instructions in a prompt are requests. When something goes wrong, you need rules.</p><p>That&#x2019;s what guardrails are. They&#x2019;re rules you attach to an n8n agent that check what it sends and receives, and decide what happens when a rule is broken, without relying on the model to remember.</p><h4 id="what%E2%80%99s-in-the-guardrails-section">What&#x2019;s in the Guardrails section</h4><p><strong>Ready-made checks.</strong> Start with the ones most teams need: blocked keywords, personal data (PII), secret keys like API tokens, URLs outside an allowlist, jailbreak attempts, content that isn&#x2019;t safe for work, and requests that drift off the topics you define.</p><p><strong>Your own checks, as workflows.</strong> If a default doesn&#x2019;t fit, build the check as an n8n workflow. The agent sends the message to your workflow, your logic decides, and the workflow responds. If the check fails or times out, the agent stops the call instead of letting it through.</p><p><strong>A response for every rule.</strong> For each guardrail, choose what happens: block the request, redact the match and carry on, or send it for review.</p><p><strong>Approvals where people already work.</strong> Reviews can go to a person or channel in Slack or Microsoft Teams, or to an approval workflow that auto-approves the clear cases and asks a person about the rest. Tools can also require approval on their own.</p><p><strong>Budgets.</strong> A session budget stops an agent that&#x2019;s spending too much in one conversation; a monthly budget flags it for review. Model-based guardrail checks count toward the budget too.</p><h4 id="set-up-your-first-guardrail">Set up your first guardrail</h4><ol><li>Open your agent and go to the <strong>Guardrails</strong> section.</li><li>Click <strong>Add guardrail</strong> and pick what to check.</li><li>Configure it: for example the keywords to block or the allowed domains.</li><li>Choose the response: block, redact or send to review.</li><li>Choose what it checks (messages from the user, the agent&#x2019;s replies, messages to tools, results from tools) and which tools to run on. By default, a guardrail checks everything, so you start safe and loosen it if you need to.</li></ol><p>By default n8n Agents have no guardrails until you add one, so nothing changes for existing agents.</p><h4 id="a-quick-example">A quick example</h4><p>Say you&#x2019;ve built an HR helper agent that answers questions and can update records in your HR system. You could add three guardrails:</p><ul><li><strong>PII detection</strong> on messages to tools, set to redact, so personal details don&#x2019;t get passed to tools that don&#x2019;t need them.</li><li><strong>Topical alignment</strong> on user messages, set to block, so the agent sticks to HR questions.</li><li>An <strong>approval</strong> on the &#x201c;update record&#x201d; tool, routed to the HR team&#x2019;s Slack channel.</li></ul><p>When someone asks the agent to change a salary, the request lands in Slack. Someone from HR approves or rejects it there, and the agent carries on accordingly. Afterwards, the agent session shows exactly which guardrail ran and what it did.</p><h4 id="good-to-know">Good to know</h4><ul><li><strong>They aren&#x2019;t a guarantee.</strong> Pattern checks like keywords and secret keys are predictable. Checks that use a model, like jailbreak and NSFW detection, depend on the model and won&#x2019;t catch everything.</li><li><strong>They add a little cost and time.</strong> Model-based and workflow checks run on every covered message.</li></ul><h4 id="get-started">Get started</h4><p>Guardrails are available for n8n Agents from n8n 3.7.</p><p>Pick an agent you&#x2019;d like to put in front of more people. Add one guardrail for personal data and one for the topic it should stick to, then try to break them in the test chat. Open the session afterwards to see what happened.</p><p><a href="https://docs.n8n.io/build/build-and-manage-agents/guardrails-and-approvals">Read about guardrails and approvals in the docs</a> and tell us which rules you need in <a href="https://community.n8n.io/t/guardrails-for-n8n-agents-block-redact-or-approve-what-your-agent-does/337883">the community forum thread</a>. It&apos;s the first of a few updates on running agents safely in production.</p>]]></content:encoded></item>
-<item><title><![CDATA[In 2026, partners chose n8n as the AI orchestration layer]]></title><description><![CDATA[<p>Enterprises don&apos;t adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. That is why we spent the last 18 months building an</p>]]></description><link>https://blog.n8n.io/partner-ecosystem-2026/</link><guid isPermaLink="false">6b23cea00abf040001cfb17d</guid><category><![CDATA[Company news]]></category><dc:creator><![CDATA[n8n team]]></dc:creator><pubDate>Thu, 17 Dec 2026 14:14:07 GMT</pubDate><media:content url="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/partner-wrap-up-2026-header.png" medium="image"/><content:encoded><![CDATA[<img src="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/partner-wrap-up-2026-header.png" alt="In 2026, partners chose n8n as the AI orchestration layer"><p>Enterprises don&apos;t adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. That is why we spent the last 18 months building an ecosystem around n8n: enterprise software leaders, hyperscalers, AI infrastructure providers, global and regional&#xa0;system integrators and thousands of agencies.</p><p>Partners bring industry knowledge, existing customer relationships and the capacity to deliver. Customers get a team that knows their systems, helps them set up governance and a Center of Excellence, and stays with them after go-live.</p><p>Today, one in three of our deals involves a partner and accounts where an agency is involved are associated with some of our strongest 12-month retention signals. We also announced major partnerships with SAP, NVIDIA,&#xa0;Accenture&#xa0;and Capgemini, among others.</p><blockquote>&#x201c;n8n started as a community favorite, built by people who wanted to automate their own work. Partners have played an important role in turning it into the orchestration layer for enterprise AI.&#x201d;<br><br>&#x2014; Jan Oberhauser, CEO and founder of n8n</blockquote><h2 id="solution-partners-taking-ai-workflows-from-pilot-to-production">Solution partners: taking AI workflows from pilot to production</h2><p>Most AI projects don&#x2019;t stall on the technology. They stall on everything around it: who owns the platform, how it&#x2019;s governed, and which process goes first. That&#x2019;s the work our solution partners take on.</p><p>We work with global system integrators like Accenture and Capgemini and regional ones across the world, from the US, Brazil and Germany; to South Korea&#xa0;helping some of the world&apos;s largest companies run n8n as a governed, company-wide platform.</p><p>At a major multinational technology platform, Accenture rolled out n8n with one goal: to make every employee a builder. The company had a backlog of 800-900 automation ideas before launch, so demand was never the issue. The real test was whether people would build their own automations once they had access.</p><p>They did. In under three months, active users tripled to more than 4,000. The number of workflows running each month quadrupled, and executions grew more than tenfold. All of this happened without any active outreach to new users. Employees now teach each other: more than 1,100 signed up for the first n8n learning mission, and it holds a five-star rating from over 500 reviews.</p><blockquote>&#x201c;Our clients are no longer asking whether AI agents work. They&apos;re asking how to run them across the business, safely and at scale. n8n has become a real enterprise orchestration layer, and thousands of our people already build with it. In 2027, we&apos;re deepening our partnership with n8n to help more of the Fortune 500 move AI workflows from pilot to production.&#x201d;<br><br>&#x2014; Hans-Peter Erl, MD Software &amp; Platforms, Accenture</blockquote><p>We see examples like these across all solution partners. When a partner is involved, projects are about 25% larger, they&#x2019;re 1.5x more likely to go ahead&#xa0;and customers get to value 41% faster.</p><p>We&#x2019;re working with&#xa0;over 300&#xa0;certified n8n solution partners&#xa0;helping n8n customers, with hundreds more&#xa0;in training.</p><h2 id="technology-partners-n8n-inside-the-enterprise-ai-stack">Technology partners: n8n inside the enterprise AI stack</h2><p>The platforms enterprises already run are choosing n8n as their orchestration layer. In 2026, three partnerships showed what that looks like: SAP embedded n8n in Joule Studio, their agent-building environment, Microsoft brought n8n into its marketplace and agent ecosystem, and NVIDIA made its AI stack work natively inside n8n.</p><h3 id="sap-n8n-embedded-in-joule-studio">SAP: n8n embedded in Joule Studio</h3><p>In May, SAP took a minority stake in n8n at a &#x24;5.2 billion valuation. We also signed a multi-year agreement to embed n8n natively in Joule Studio, the agent-building environment of the SAP Business AI Platform.</p><p>99% of the world&#x2019;s largest companies run SAP. For SAP customers, this means you can connect SAP and non-SAP systems through 1,000+ integrations using n8n inside SAP. It&#x2019;s fully managed, runs on your existing SAP BTP credits, and keeps your data inside SAP&#x2019;s governance boundary. It has been in SAP&#x2019;s Early Adopter Care Program since November, and general availability is planned for&#xa0;Q1&#xa0;2027.</p><blockquote>&#x201c;Our customers want AI agents that work across their whole business, and that includes the systems that sit outside SAP. With n8n in Joule Studio, developers can orchestrate those agents visually, connect them to more than 1,000 tools, and keep everything running on SAP Business AI Platform under the governance they already trust.&#x201d;<br><br>&#x2014; Jonathan von R&#xfc;den, Chief AI Officer, SAP</blockquote><p>Outside Joule Studio, the new SAP OData node connects standalone n8n to SAP systems, including ECC through SAP Gateway. That means customers who are still moving to S/4HANA can start running processes with agents now.</p><h3 id="microsoft-meeting-enterprise-customers-where-they-are">Microsoft: meeting enterprise customers where they are</h3><p>Agents built in Copilot Studio or Foundry go further when n8n connects them to the CRM, ERP and ticketing systems a business runs on. In 2026, we launched multiple integrations to make that easier. n8n is also available on the Microsoft Marketplace, making it seamless for customers to subscribe to n8n.</p><p>Inside n8n, you can use Microsoft services, <strong>from Foundry models to Dataverse, </strong>and work with your n8n agents straight from Teams.<strong>&#xa0;You can also govern n8n agents in Agent 365</strong>, Microsoft&#x2019;s control plane&#xa0;and observability platform.</p><p>An agent only helps if people actually use it. That&#x2019;s why n8n agents and workflows run inside the tools your teams already work in, from Microsoft 365 and Copilot to Slack. Nobody has to learn a new app.</p><blockquote>&#x201c;2026 was an important year for our partnership with n8n. We established a strong foundation across Azure, Marketplace and agentic AI. In 2027, our focus is on building on that momentum through deeper technical integrations, closer collaboration with our field teams and joint customer opportunities. Ultimately, we want to make it easier for enterprises to move from experimenting with AI agents to deploying them at scale.&#x201d;<br><br>&#x2014; Ahmed Mabrouk, Head of Software Partners EMEA, Microsoft</blockquote><h3 id="nvidia-sovereign-ai-for-the-enterprise"><strong>NVIDIA: sovereign AI for the enterprise</strong></h3><p>Throughout 2026, we built our partnership with NVIDIA around a shared vision: private, sovereign execution&#xa0; as the standard for enterprise AI.&#xa0;</p><p>NVIDIA provides the compute and its open Nemotron models, which customers can run in their own data center or AI Factory. n8n connects those models to the business, from ERP and CRM to ticketing. n8n also decides what each AI agent is allowed to do, with human approval where it matters and a record of every action it takes.</p><p>Together with NVIDIA, we&apos;re making sovereign AI real for enterprises. That means AI that runs on infrastructure they control, works with the systems they already run on, and follows the rules they set. This helps enterprises put AI to work across the business without giving up control of their data.</p><h3 id="the-next-step-work-with-agencies-who-bring-n8n-to-every-business">The next step: work with agencies who bring n8n to every business</h3><p>On <strong>30th March 2027</strong>, we&apos;re relaunching the n8n Expert Partner Program with one front door for every solution partner who builds and delivers on n8n, from solo builders and agencies to consultancies, SIs and GSIs.</p><h3 id="why-agencies-and-why-now">Why agencies, and why now</h3><p>Until now, our partner program was built mainly for consultancies and system integrators. But most businesses don&apos;t have an SI. Many have an agency instead: a small team that builds and runs automation for businesses that lack the time or in-house expertise to do it themselves.</p><p>Agencies are already central to how n8n grows:</p><ul><li><strong>They reach businesses we can&apos;t reach alone.</strong>&#xa0;About one in three n8n accounts is owned by an agency. Through them, n8n reaches small and mid-sized businesses across industries and regions.</li><li><strong>They make customers successful.</strong>&#xa0;Accounts where an agency is involved are associated with some of our strongest 12-month retention signals. Many grow their use of n8n over time, and some move up to Enterprise.</li><li><strong>They&apos;re building their business on n8n.</strong>&#xa0;AI and automation are among the fastest-growing services agencies offer. For many of them, n8n has become the business.</li></ul><p>The demand is already here. Tens of thousands of agency-owned accounts run on n8n, 5,500 agencies are on our waitlist, and around 350 apply to become partners every month.</p><h2 id="growing-with-our-partners-in-2027">Growing with our partners in 2027</h2><p>AI only creates value when it runs the business, and that takes both the right platform and the right people. In 2027, we&#x2019;re growing our partner team across the Americas, EMEA and APAC, investing in partner capabilities inside n8n, and building more joint offers with our partners for specific industries.</p><p><a href="https://n8n.io/partners/">Join our partner ecosystem, or find an Expert Partner for your next project.</a></p>]]></content:encoded></item>
+<item><title><![CDATA[In 2026, partners chose n8n as the AI orchestration layer]]></title><description><![CDATA[<p>Enterprises don&apos;t adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. That is why we spent the last 18 months building an</p>]]></description><link>https://blog.n8n.io/partner-ecosystem-2026/</link><guid isPermaLink="false">6b23cea00abf040001cfb17d</guid><category><![CDATA[Company news]]></category><dc:creator><![CDATA[Hugues Vincent]]></dc:creator><pubDate>Thu, 17 Dec 2026 14:14:07 GMT</pubDate><media:content url="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/partner-wrap-up-2026-header.png" medium="image"/><content:encoded><![CDATA[<img src="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/partner-wrap-up-2026-header.png" alt="In 2026, partners chose n8n as the AI orchestration layer"><p>Enterprises don&apos;t adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. That is why we spent the last 18 months building an ecosystem around n8n: enterprise software leaders, hyperscalers, AI infrastructure providers, global and regional&#xa0;system integrators and thousands of agencies.</p><p>Partners bring industry knowledge, existing customer relationships and the capacity to deliver. Customers get a team that knows their systems, helps them set up governance and a Center of Excellence, and stays with them after go-live.</p><p>Today, one in three of our deals involves a partner and accounts where an agency is involved are associated with some of our strongest 12-month retention signals. We also announced major partnerships with SAP, NVIDIA,&#xa0;Accenture&#xa0;and Capgemini, among others.</p><blockquote>&#x201c;n8n started as a community favorite, built by people who wanted to automate their own work. Partners have played an important role in turning it into the orchestration layer for enterprise AI.&#x201d;<br><br>&#x2014; Jan Oberhauser, CEO and founder of n8n</blockquote><h2 id="solution-partners-taking-ai-workflows-from-pilot-to-production">Solution partners: taking AI workflows from pilot to production</h2><p>Most AI projects don&#x2019;t stall on the technology. They stall on everything around it: who owns the platform, how it&#x2019;s governed, and which process goes first. That&#x2019;s the work our solution partners take on.</p><p>We work with global system integrators like Accenture and Capgemini and regional ones across the world, from the US, Brazil and Germany; to South Korea&#xa0;helping some of the world&apos;s largest companies run n8n as a governed, company-wide platform.</p><p>At a major multinational technology platform, Accenture rolled out n8n with one goal: to make every employee a builder. The company had a backlog of 800-900 automation ideas before launch, so demand was never the issue. The real test was whether people would build their own automations once they had access.</p><p>They did. In under three months, active users tripled to more than 4,000. The number of workflows running each month quadrupled, and executions grew more than tenfold. All of this happened without any active outreach to new users. Employees now teach each other: more than 1,100 signed up for the first n8n learning mission, and it holds a five-star rating from over 500 reviews.</p><blockquote>&#x201c;Our clients are no longer asking whether AI agents work. They&apos;re asking how to run them across the business, safely and at scale. n8n has become a real enterprise orchestration layer, and thousands of our people already build with it. In 2027, we&apos;re deepening our partnership with n8n to help more of the Fortune 500 move AI workflows from pilot to production.&#x201d;<br><br>&#x2014; Hans-Peter Erl, MD Software &amp; Platforms, Accenture</blockquote><p>We see examples like these across all solution partners. When a partner is involved, projects are about 25% larger, they&#x2019;re 1.5x more likely to go ahead&#xa0;and customers get to value 41% faster.</p><p>We&#x2019;re working with&#xa0;over 300&#xa0;certified n8n solution partners&#xa0;helping n8n customers, with hundreds more&#xa0;in training.</p><h2 id="technology-partners-n8n-inside-the-enterprise-ai-stack">Technology partners: n8n inside the enterprise AI stack</h2><p>The platforms enterprises already run are choosing n8n as their orchestration layer. In 2026, three partnerships showed what that looks like: SAP embedded n8n in Joule Studio, their agent-building environment, Microsoft brought n8n into its marketplace and agent ecosystem, and NVIDIA made its AI stack work natively inside n8n.</p><h3 id="sap-n8n-embedded-in-joule-studio">SAP: n8n embedded in Joule Studio</h3><p>In May, SAP took a minority stake in n8n at a &#x24;5.2 billion valuation. We also signed a multi-year agreement to embed n8n natively in Joule Studio, the agent-building environment of the SAP Business AI Platform.</p><p>99% of the world&#x2019;s largest companies run SAP. For SAP customers, this means you can connect SAP and non-SAP systems through 1,000+ integrations using n8n inside SAP. It&#x2019;s fully managed, runs on your existing SAP BTP credits, and keeps your data inside SAP&#x2019;s governance boundary. It has been in SAP&#x2019;s Early Adopter Care Program since November, and general availability is planned for&#xa0;Q1&#xa0;2027.</p><blockquote>&#x201c;Our customers want AI agents that work across their whole business, and that includes the systems that sit outside SAP. With n8n in Joule Studio, developers can orchestrate those agents visually, connect them to more than 1,000 tools, and keep everything running on SAP Business AI Platform under the governance they already trust.&#x201d;<br><br>&#x2014; Jonathan von R&#xfc;den, Chief AI Officer, SAP</blockquote><p>Outside Joule Studio, the new SAP OData node connects standalone n8n to SAP systems, including ECC through SAP Gateway. That means customers who are still moving to S/4HANA can start running processes with agents now.</p><h3 id="microsoft-meeting-enterprise-customers-where-they-are">Microsoft: meeting enterprise customers where they are</h3><p>Agents built in Copilot Studio or Foundry go further when n8n connects them to the CRM, ERP and ticketing systems a business runs on. In 2026, we launched multiple integrations to make that easier. n8n is also available on the Microsoft Marketplace, making it seamless for customers to subscribe to n8n.</p><p>Inside n8n, you can use Microsoft services, <strong>from Foundry models to Dataverse, </strong>and work with your n8n agents straight from Teams.<strong>&#xa0;You can also govern n8n agents in Agent 365</strong>, Microsoft&#x2019;s control plane&#xa0;and observability platform.</p><p>An agent only helps if people actually use it. That&#x2019;s why n8n agents and workflows run inside the tools your teams already work in, from Microsoft 365 and Copilot to Slack. Nobody has to learn a new app.</p><blockquote>&#x201c;2026 was an important year for our partnership with n8n. We established a strong foundation across Azure, Marketplace and agentic AI. In 2027, our focus is on building on that momentum through deeper technical integrations, closer collaboration with our field teams and joint customer opportunities. Ultimately, we want to make it easier for enterprises to move from experimenting with AI agents to deploying them at scale.&#x201d;<br><br>&#x2014; Ahmed Mabrouk, Head of Software Partners EMEA, Microsoft</blockquote><h3 id="nvidia-sovereign-ai-for-the-enterprise"><strong>NVIDIA: sovereign AI for the enterprise</strong></h3><p>Throughout 2026, we built our partnership with NVIDIA around a shared vision: private, sovereign execution&#xa0; as the standard for enterprise AI.&#xa0;</p><p>NVIDIA provides the compute and its open Nemotron models, which customers can run in their own data center or AI Factory. n8n connects those models to the business, from ERP and CRM to ticketing. n8n also decides what each AI agent is allowed to do, with human approval where it matters and a record of every action it takes.</p><p>Together with NVIDIA, we&apos;re making sovereign AI real for enterprises. That means AI that runs on infrastructure they control, works with the systems they already run on, and follows the rules they set. This helps enterprises put AI to work across the business without giving up control of their data.</p><h3 id="the-next-step-work-with-agencies-who-bring-n8n-to-every-business">The next step: work with agencies who bring n8n to every business</h3><p>On <strong>30th March 2027</strong>, we&apos;re relaunching the n8n Expert Partner Program with one front door for every solution partner who builds and delivers on n8n, from solo builders and agencies to consultancies, SIs and GSIs.</p><h3 id="why-agencies-and-why-now">Why agencies, and why now</h3><p>Until now, our partner program was built mainly for consultancies and system integrators. But most businesses don&apos;t have an SI. Many have an agency instead: a small team that builds and runs automation for businesses that lack the time or in-house expertise to do it themselves.</p><p>Agencies are already central to how n8n grows:</p><ul><li><strong>They reach businesses we can&apos;t reach alone.</strong>&#xa0;About one in three n8n accounts is owned by an agency. Through them, n8n reaches small and mid-sized businesses across industries and regions.</li><li><strong>They make customers successful.</strong>&#xa0;Accounts where an agency is involved are associated with some of our strongest 12-month retention signals. Many grow their use of n8n over time, and some move up to Enterprise.</li><li><strong>They&apos;re building their business on n8n.</strong>&#xa0;AI and automation are among the fastest-growing services agencies offer. For many of them, n8n has become the business.</li></ul><p>The demand is already here. Tens of thousands of agency-owned accounts run on n8n, 5,500 agencies are on our waitlist, and around 350 apply to become partners every month.</p><h2 id="growing-with-our-partners-in-2027">Growing with our partners in 2027</h2><p>AI only creates value when it runs the business, and that takes both the right platform and the right people. In 2027, we&#x2019;re growing our partner team across the Americas, EMEA and APAC, investing in partner capabilities inside n8n, and building more joint offers with our partners for specific industries.</p><p><a href="https://n8n.io/partners/">Join our partner ecosystem, or find an Expert Partner for your next project.</a></p>]]></content:encoded></item>
 <item><title><![CDATA[How we built an AI SDR that aligns with our company values]]></title><description><![CDATA[Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust]]></description><link>https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/</link><guid isPermaLink="false">6b08303db557bc000182e373</guid><category><![CDATA[n8n on n8n]]></category><dc:creator><![CDATA[Lucas Nilsson]]></dc:creator><pubDate>Thu, 17 Dec 2026 08:18:00 GMT</pubDate><media:content url="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/11/n8n_on_n8n_04_Freddie_blog_header.jpg" medium="image"/><content:encoded><![CDATA[<img src="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/11/n8n_on_n8n_04_Freddie_blog_header.jpg" alt="How we built an AI SDR that aligns with our company values"><p>Automating work done by Sales Development Representatives (SDRs) has been one of the breakout use cases for powerful new AI models in the last couple of years, but many of these solutions seem to have caused more harm than good. Founders have described how using agents for high-volume, outbound sales can result in brand damage and sub-one-percent reply rates, due to generic, AI-generated outreach messages putting off potential customers.</p><p>But at n8n we&#x2019;re hardwired to think about how the technology we&#x2019;re building can help us grow our own business and, through careful design choices, we&#x2019;ve developed our own AI SDR that aligns with our company&#x2019;s values while generating a real sales pipeline.</p><p>We started this process earlier this year, by looking at our sales team and identifying where automation actually made sense as the solution. Our SDRs were spending huge amounts of time &#x2014; up to 20 hours per week &#x2014; on email triage, ranging from genuine sales questions to queries about usage of licences.</p><p>We had no quick way of filtering the highest priority requests to ones that were less revenue-critical, resulting in actual sales emails getting slow responses.</p><p>In both cases, this felt like work that could be sped up by automation: many of the questions being asked were similar in nature, and many of the answers were written down in company documents.</p><p>Solving this in the past would have just involved hiring more people to do that laborious work. Instead we began building Freddie, an AI SDR that responds to inbound queries, asking the right questions to qualify those leads, speeding up response times from hours to minutes while improving the consistency and coverage of how we manage our funnel.</p><p>It either sends qualified leads to a human SDR who handles the last steps in booking a meeting with an account executive (AE), or takes care of that process fully autonomously. Today, Freddie has generated more than &#x20ac;2.7 million in sales pipeline through meetings booked with AEs without human involvement.</p><blockquote><em>&#x201c;The mission statement for an AI SDR is exactly the same as for a human one,&#x201d; says Walid Sharif, n8n&#x2019;s head of sales development: &#x201c;It should engage every prospect quickly, intelligently and at scale, understand what they actually need, and move revenue forward without wrecking the experience.&#x201d;</em></blockquote><p>Doing this in a way that aligns with our company values has required thoughtful choices at every step of development. These range from deciding to focus on inbound rather than outbound sales, to ensuring Freddie always advises customers towards the best product tier rather than upselling, and being transparent with people about when they&#x2019;re speaking to AI.</p><h2 id="why-we-chose-inbound-over-outbound">Why we chose inbound over outbound</h2><p>Choosing to keep Freddie focussed on inbound rather than outbound sales was the launch point for ensuring our AI SDR would generate positive results.</p><p>n8n&#x2019;s reputation in the market means that we have a high volume of high-intent inbound enquiries. People find us, want to try the product and write in with questions, creating a good fit for automated consultative engagement, as most of the answers they need are fairly predictable and standardised: something AI can handle.</p><p>And the results bear this out: Freddie responds to 100% of inbound leads, with 73% going to a human for further engagement, and just under half of those resulting in a fully autonomously booked meeting with an account executive.</p><p>But outbound is a very different beast &#x2013; and we decided early on that humans were best suited to handle it.</p><p>Our outbound sales team are focussed on high-value, enterprise contracts, where the decision makers on the buyer side are senior team leaders who are time poor and will ask complex questions before trying a new tool. An AI SDR doing outreach would be off-putting to the kind of experienced people we want to talk to, because no CIO or CTO wants to be contacted by a bot.</p><p>Winning an enterprise contract means taking a point of view on the client and reading the situation with nuance, and AI currently doesn&#x2019;t have the level of human judgement required to do that.</p><h2 id="not-appearing-predatory">Not appearing predatory</h2><p>Freddie focus on recommending the best option for the person writing in, even if that means pointing them to a lower-tier, less expensive product. Prospective customers notice this, and appreciate it when they get sales advice that has their best interests at heart, rather than pressuring them into spending more than they need to.</p><p>This fits into how we treat our users more widely. It starts with our founder Jan&#x2019;s commitment to putting the community first and not trying to sell people things they don&#x2019;t need, a core element of n8n&#x2019;s company culture that is ingrained throughout our team, and into how we&#x2019;ve designed our AI SDR.</p><h2 id="building-trust">Building trust</h2><p>Another design choice that helps Freddie to build user trust, says Walid, is that it&#x2019;s trained to engage with leads similarly to how a good human SDR would.</p><blockquote><em>&#x201c;A key skill in sales, and in life, is listening. You say: just to summarise, here&#x2019;s the problem you&#x2019;re having, here are your constraints, here&#x2019;s what you&#x2019;re trying to do, did I get that right? And the person feels heard,&#x201d; he explains. &#x201c;Freddie does that because that&#x2019;s the behaviour worth copying.&#x201d;</em></blockquote><p>We also had to decide how Freddie would present itself.</p><p>Every email is signed off &#x201c;Freddie AI&#x201d;, to make sure we&#x2019;re being transparent with our users that they&#x2019;re talking to an AI. We expected some pushback on that, but it hasn&#x2019;t come.</p><blockquote><em>&#x201c;People write back with &#x2018;Dear Freddie&#x2019;. They thank it. You don&#x2019;t need to be polite to a bot, and they are anyway. I take that as a verdict on the experience,&#x201d; says Walid.</em></blockquote><p>But that transparency has a cost we chose to accept. Josef Hlava, the engineer who built Freddie, said: &#x201c;We&#x2019;d get far fewer escalation requests if we hid the fact that it&#x2019;s AI. We&#x2019;re not going to do that. The disclosure is how we get the feedback that makes it better.&#x201d;</p><p>On top of cutting response times from two to three hours to two to three minutes, Freddie also improves the consistency of attention that our users get.</p><blockquote><em>&#x201c;A human will naturally give more attention to someone buying enterprise than someone on a free licence. That&#x2019;s not a criticism, it&#x2019;s how incentives work,&#x201d; says Josef. &#x201c;Freddie doesn&#x2019;t make that distinction, and it won&#x2019;t start making it when volume goes up.&#x201d;</em></blockquote><p>Taken together, choices like these show that you can put automation in front of customers and provide an experience that protects your reputation, and still get real revenue outcomes that don&#x2019;t compromise users&#x2019; trust in what you&#x2019;re offering them.</p>]]></content:encoded></item>
 <item><title><![CDATA[Do not disturb: Building an E-paper meeting status display for Nod]]></title><description><![CDATA[<p>My husband and I both work from home, which means we&apos;re often navigating our respective workdays under the same roof. Sometimes, we&apos;ll exchange meeting schedules at the start of the day so that we have a general sense of when the other is available to chat.</p>]]></description><link>https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/</link><guid isPermaLink="false">6b207f63cdb2d60001f68656</guid><category><![CDATA[Tutorial]]></category><category><![CDATA[IoT]]></category><dc:creator><![CDATA[April Gittens]]></dc:creator><pubDate>Wed, 16 Dec 2026 15:30:00 GMT</pubDate><media:content url="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/blog-header.png" medium="image"/><content:encoded><![CDATA[<img src="https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/blog-header.png" alt="Do not disturb: Building an E-paper meeting status display for Nod"><p>My husband and I both work from home, which means we&apos;re often navigating our respective workdays under the same roof. Sometimes, we&apos;ll exchange meeting schedules at the start of the day so that we have a general sense of when the other is available to chat.</p><p>Of course, not every meeting makes it onto the calendar. Sometimes, a coworker needs a quick chat that turns into a 30-minute meeting. Therefore, I wanted a visual indicator outside of my office door for my husband to know when I&apos;m in a meeting vs. when I&apos;m available to chat. This way, I could avoid a surprise guest for a call.</p><p>Naturally, I saw this as an opportunity to bring together a little electronics and automation! Using an e-paper display and an n8n workflow, I created a meeting status indicator that I could update via my Nod agent, without having to physically interact with the display.</p><h2 id="bringing-nod-into-the-equation"><strong>Bringing Nod into the equation</strong></h2><p>Throughout my workday, I co-work with Basil, my personal Nod agent that runs on my computer. Given that I&apos;m already interacting with Basil throughout the day, it felt like a natural extension of how I work to have it manage my meeting status as well.</p><p>I created a rule for Basil that prompts the agent to execute my Inky Frame Meeting Display workflow.</p><pre><code class="language-markdown">When I tell you to start a meeting or call now, run my Inky Frame Meeting 
 Display workflow. Extract the title of the meeting and duration from my 
@@ -945,7 +945,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/ia-francaise</link>
   <description><![CDATA[]]></description>
-  <pubDate>Mon, 21 Dec 2026 05:27:00 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 08:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a85a4265b968262e9ee4_IA%20_%20Top%20IA%20franc%CC%A7aises%20-%20Ecole%20Cube.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a85a4265b968262e9ee4_IA%20_%20Top%20IA%20franc%CC%A7aises%20-%20Ecole%20Cube.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a85a4265b968262e9ee4_IA%20_%20Top%20IA%20franc%CC%A7aises%20-%20Ecole%20Cube.avif" /> ]]></content:encoded>
@@ -954,7 +954,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/guide-du-seo-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 13 Dec 2026 08:27:00 GMT</pubDate>
+  <pubDate>Mon, 21 Dec 2026 09:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a91f269408ea956ec1c7_Growth%20marketing%20_%20SEO%20IA%20_%20guide%20complet%20des%20meilleures%20pratiques.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a91f269408ea956ec1c7_Growth%20marketing%20_%20SEO%20IA%20_%20guide%20complet%20des%20meilleures%20pratiques.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a91f269408ea956ec1c7_Growth%20marketing%20_%20SEO%20IA%20_%20guide%20complet%20des%20meilleures%20pratiques.avif" /> ]]></content:encoded>
@@ -963,7 +963,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/generateur-videos-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Mon, 14 Dec 2026 05:27:00 GMT</pubDate>
+  <pubDate>Sun, 13 Dec 2026 14:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ab601dbcc21a72224404_IA%20_%20Ge%CC%81ne%CC%81rateur%20de%20vide%CC%81os%20IA%20_%20Notre%20meilleur%20classement%20par%20l%27Ecole%20Cube.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ab601dbcc21a72224404_IA%20_%20Ge%CC%81ne%CC%81rateur%20de%20vide%CC%81os%20IA%20_%20Notre%20meilleur%20classement%20par%20l%27Ecole%20Cube.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ab601dbcc21a72224404_IA%20_%20Ge%CC%81ne%CC%81rateur%20de%20vide%CC%81os%20IA%20_%20Notre%20meilleur%20classement%20par%20l%27Ecole%20Cube.avif" /> ]]></content:encoded>
@@ -972,7 +972,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/meilleurs-outils-ia-developpeurs</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 20 Dec 2026 08:27:00 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 09:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a2710dbf235797edb3d9_IA%20_%20Meilleurs%20outils%20IA%20pour%20les%20de%CC%81veloppeurs%20_%20Notre%20classement%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a2710dbf235797edb3d9_IA%20_%20Meilleurs%20outils%20IA%20pour%20les%20de%CC%81veloppeurs%20_%20Notre%20classement%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16a2710dbf235797edb3d9_IA%20_%20Meilleurs%20outils%20IA%20pour%20les%20de%CC%81veloppeurs%20_%20Notre%20classement%20en%202026.avif" /> ]]></content:encoded>
@@ -981,7 +981,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/meilleur-chat-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 20 Dec 2026 03:27:00 GMT</pubDate>
+  <pubDate>Thu, 17 Dec 2026 13:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b06a31576688396ab1540b4_Chat%20IA%20_%20les%209%20meilleurs%20chats%20IA%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b06a31576688396ab1540b4_Chat%20IA%20_%20les%209%20meilleurs%20chats%20IA%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b06a31576688396ab1540b4_Chat%20IA%20_%20les%209%20meilleurs%20chats%20IA%20en%202026.avif" /> ]]></content:encoded>
@@ -990,7 +990,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/perplexity-ai-la-nouvelle-ere-de-la-recherche-intelligente</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 18 Dec 2026 08:27:00 GMT</pubDate>
+  <pubDate>Sun, 13 Dec 2026 07:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de6233f76527bd9ee4e1_IA%20_%20Perplexity%20AI%20_%20la%20nouvelle%20e%CC%80re%20de%20la%20recherche%20intelligente.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de6233f76527bd9ee4e1_IA%20_%20Perplexity%20AI%20_%20la%20nouvelle%20e%CC%80re%20de%20la%20recherche%20intelligente.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de6233f76527bd9ee4e1_IA%20_%20Perplexity%20AI%20_%20la%20nouvelle%20e%CC%80re%20de%20la%20recherche%20intelligente.avif" /> ]]></content:encoded>
@@ -999,7 +999,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/agent-ia-classement</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sat, 12 Dec 2026 09:27:00 GMT</pubDate>
+  <pubDate>Fri, 18 Dec 2026 02:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bd4f202eb5467eabe3de_IA%20_%20Meilleurs%20agents%20IA%20_%20Notre%20classement.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bd4f202eb5467eabe3de_IA%20_%20Meilleurs%20agents%20IA%20_%20Notre%20classement.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bd4f202eb5467eabe3de_IA%20_%20Meilleurs%20agents%20IA%20_%20Notre%20classement.avif" /> ]]></content:encoded>
@@ -1008,7 +1008,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/certification-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 18 Dec 2026 16:27:00 GMT</pubDate>
+  <pubDate>Mon, 14 Dec 2026 12:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ad0cb954ff77486e6fb1a7d_certification-ia-comment-obtenir-une-certification.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ad0cb954ff77486e6fb1a7d_certification-ia-comment-obtenir-une-certification.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ad0cb954ff77486e6fb1a7d_certification-ia-comment-obtenir-une-certification.avif" /> ]]></content:encoded>
@@ -1017,7 +1017,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/jev-ai-guide-complet</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 13 Dec 2026 10:27:00 GMT</pubDate>
+  <pubDate>Tue, 15 Dec 2026 21:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6acccdaa8a003b653c189626_Jev-ai-system-one-model-typesafe-api-prix-limites.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6acccdaa8a003b653c189626_Jev-ai-system-one-model-typesafe-api-prix-limites.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6acccdaa8a003b653c189626_Jev-ai-system-one-model-typesafe-api-prix-limites.avif" /> ]]></content:encoded>
@@ -1026,7 +1026,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/meta-muse-ai</link>
   <description><![CDATA[]]></description>
-  <pubDate>Wed, 16 Dec 2026 10:27:00 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 08:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ac4b34662182032a69f60a2_Muse%20AI%20-%20Agent%20IA%20personnel%20de%20Meta.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ac4b34662182032a69f60a2_Muse%20AI%20-%20Agent%20IA%20personnel%20de%20Meta.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ac4b34662182032a69f60a2_Muse%20AI%20-%20Agent%20IA%20personnel%20de%20Meta.avif" /> ]]></content:encoded>
@@ -1035,7 +1035,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/world-models</link>
   <description><![CDATA[]]></description>
-  <pubDate>Thu, 17 Dec 2026 18:27:00 GMT</pubDate>
+  <pubDate>Thu, 17 Dec 2026 13:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9577fd3d11fcd45a4c02_D%C3%A9couvrez%20tout%20sur%20les%20world%20models%20%20d%C3%A9finition%20usages%20concrets.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9577fd3d11fcd45a4c02_D%C3%A9couvrez%20tout%20sur%20les%20world%20models%20%20d%C3%A9finition%20usages%20concrets.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9577fd3d11fcd45a4c02_D%C3%A9couvrez%20tout%20sur%20les%20world%20models%20%20d%C3%A9finition%20usages%20concrets.avif" /> ]]></content:encoded>
@@ -1044,7 +1044,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/humaniser-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 13 Dec 2026 20:27:00 GMT</pubDate>
+  <pubDate>Sun, 13 Dec 2026 07:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9ef26896a776a8bee6d7_comment%20rendre%20un%20texte%20g%C3%A9n%C3%A9r%C3%A9%20par%20IA%20plus%20humain.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9ef26896a776a8bee6d7_comment%20rendre%20un%20texte%20g%C3%A9n%C3%A9r%C3%A9%20par%20IA%20plus%20humain.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aab9ef26896a776a8bee6d7_comment%20rendre%20un%20texte%20g%C3%A9n%C3%A9r%C3%A9%20par%20IA%20plus%20humain.avif" /> ]]></content:encoded>
@@ -1053,7 +1053,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/certifications-marketing-digital</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 18 Dec 2026 19:27:00 GMT</pubDate>
+  <pubDate>Mon, 21 Dec 2026 16:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a9938181b4fae54aaf713dd_Certificat%20marketing%20digital%20%20la%20certification%20e%CC%81ligible%20CPF.png" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a9938181b4fae54aaf713dd_Certificat%20marketing%20digital%20%20la%20certification%20e%CC%81ligible%20CPF.png" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a9938181b4fae54aaf713dd_Certificat%20marketing%20digital%20%20la%20certification%20e%CC%81ligible%20CPF.png" /> ]]></content:encoded>
@@ -1062,7 +1062,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/ai-act</link>
   <description><![CDATA[]]></description>
-  <pubDate>Wed, 16 Dec 2026 11:27:00 GMT</pubDate>
+  <pubDate>Sat, 19 Dec 2026 02:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a7c2b517d737817c001f274_AI-Act-ce-qui-change-pour-entreprises-salaries-createurs-de-contenus.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a7c2b517d737817c001f274_AI-Act-ce-qui-change-pour-entreprises-salaries-createurs-de-contenus.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6a7c2b517d737817c001f274_AI-Act-ce-qui-change-pour-entreprises-salaries-createurs-de-contenus.avif" /> ]]></content:encoded>
@@ -1071,7 +1071,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/geo-generative-engine-optimization</link>
   <description><![CDATA[]]></description>
-  <pubDate>Fri, 18 Dec 2026 05:27:00 GMT</pubDate>
+  <pubDate>Sun, 20 Dec 2026 01:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6abd230ca4ba29084c6a97b5_Blog%20image%20(6).png" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6abd230ca4ba29084c6a97b5_Blog%20image%20(6).png" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6abd230ca4ba29084c6a97b5_Blog%20image%20(6).png" /> ]]></content:encoded>
@@ -1080,7 +1080,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/skills-claude</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sat, 19 Dec 2026 18:27:00 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 20:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ab3d3a080b4731f8cd93e9b_skills-claude.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ab3d3a080b4731f8cd93e9b_skills-claude.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6ab3d3a080b4731f8cd93e9b_skills-claude.avif" /> ]]></content:encoded>
@@ -1089,7 +1089,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/aeo</link>
   <description><![CDATA[]]></description>
-  <pubDate>Thu, 17 Dec 2026 04:27:00 GMT</pubDate>
+  <pubDate>Tue, 22 Dec 2026 06:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aaa9058e7318b5aa1fc0332_comment-optimiser-AEO.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aaa9058e7318b5aa1fc0332_comment-optimiser-AEO.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6aaa9058e7318b5aa1fc0332_comment-optimiser-AEO.avif" /> ]]></content:encoded>
@@ -1098,7 +1098,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/sora-ai-le-nouveau-generateur-de-video-d-open-ai</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 20 Dec 2026 11:27:00 GMT</pubDate>
+  <pubDate>Fri, 18 Dec 2026 22:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12d57f14433489b86fd66b_IA%20_%20Sora%20AI%2C%20le%20ge%CC%81ne%CC%81rateur%20de%20vide%CC%81o%20d%E2%80%99OpenAI%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12d57f14433489b86fd66b_IA%20_%20Sora%20AI%2C%20le%20ge%CC%81ne%CC%81rateur%20de%20vide%CC%81o%20d%E2%80%99OpenAI%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12d57f14433489b86fd66b_IA%20_%20Sora%20AI%2C%20le%20ge%CC%81ne%CC%81rateur%20de%20vide%CC%81o%20d%E2%80%99OpenAI%20en%202026.avif" /> ]]></content:encoded>
@@ -1107,7 +1107,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/mistral-vs-chatgpt</link>
   <description><![CDATA[]]></description>
-  <pubDate>Mon, 14 Dec 2026 18:27:00 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 09:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df90042dd3ec7fdf2067_IA%20_%20Mistral%20vs%20ChatGPT%20-%20Le%20match%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df90042dd3ec7fdf2067_IA%20_%20Mistral%20vs%20ChatGPT%20-%20Le%20match%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df90042dd3ec7fdf2067_IA%20_%20Mistral%20vs%20ChatGPT%20-%20Le%20match%20en%202026.avif" /> ]]></content:encoded>
@@ -1116,7 +1116,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/comparateur-dia-choisissez-intelligemment</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sat, 19 Dec 2026 05:27:00 GMT</pubDate>
+  <pubDate>Fri, 18 Dec 2026 04:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ba3362aa4a5227be16b4_IA%20_%20Comparateur%20d%27IA%20_%20Choisissez%20intelligemment%20votre%20outil%20IA.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ba3362aa4a5227be16b4_IA%20_%20Comparateur%20d%27IA%20_%20Choisissez%20intelligemment%20votre%20outil%20IA.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16ba3362aa4a5227be16b4_IA%20_%20Comparateur%20d%27IA%20_%20Choisissez%20intelligemment%20votre%20outil%20IA.avif" /> ]]></content:encoded>
@@ -1125,7 +1125,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/classement-generation-image-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Tue, 22 Dec 2026 03:27:00 GMT</pubDate>
+  <pubDate>Thu, 17 Dec 2026 14:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bb3262aa4a5227be6558_IA%20_%20Ge%CC%81ne%CC%81rer%20une%20image%20avec%20l%27IA%20_%20Liste%20des%20meilleurs%20outils.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bb3262aa4a5227be6558_IA%20_%20Ge%CC%81ne%CC%81rer%20une%20image%20avec%20l%27IA%20_%20Liste%20des%20meilleurs%20outils.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b16bb3262aa4a5227be6558_IA%20_%20Ge%CC%81ne%CC%81rer%20une%20image%20avec%20l%27IA%20_%20Liste%20des%20meilleurs%20outils.avif" /> ]]></content:encoded>
@@ -1134,7 +1134,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/formation-claude-code</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 13 Dec 2026 12:27:00 GMT</pubDate>
+  <pubDate>Tue, 22 Dec 2026 09:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b0563d41fc07e012fa729f7_IA%20_%20Formation%20Claude%20Code%20(Anthropic).avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b0563d41fc07e012fa729f7_IA%20_%20Formation%20Claude%20Code%20(Anthropic).avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b0563d41fc07e012fa729f7_IA%20_%20Formation%20Claude%20Code%20(Anthropic).avif" /> ]]></content:encoded>
@@ -1143,7 +1143,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/quel-outil-en-ligne-creer-site-sans-coder</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sat, 19 Dec 2026 14:27:00 GMT</pubDate>
+  <pubDate>Thu, 17 Dec 2026 08:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12ddae7fbd9bbe5c12fa68_No-Code%20_%20Quel%20outil%20en%20ligne%20pour%20cre%CC%81er%20mon%20site%20facilement%20sans%20coder%20_.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12ddae7fbd9bbe5c12fa68_No-Code%20_%20Quel%20outil%20en%20ligne%20pour%20cre%CC%81er%20mon%20site%20facilement%20sans%20coder%20_.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12ddae7fbd9bbe5c12fa68_No-Code%20_%20Quel%20outil%20en%20ligne%20pour%20cre%CC%81er%20mon%20site%20facilement%20sans%20coder%20_.avif" /> ]]></content:encoded>
@@ -1152,7 +1152,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/podcasts-ia</link>
   <description><![CDATA[]]></description>
-  <pubDate>Sun, 20 Dec 2026 01:27:00 GMT</pubDate>
+  <pubDate>Fri, 18 Dec 2026 23:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de192ba4df9411f32f69_IA%20_%20Top%2010%20des%20meilleurs%20podcasts%20IA%20en%202026.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de192ba4df9411f32f69_IA%20_%20Top%2010%20des%20meilleurs%20podcasts%20IA%20en%202026.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12de192ba4df9411f32f69_IA%20_%20Top%2010%20des%20meilleurs%20podcasts%20IA%20en%202026.avif" /> ]]></content:encoded>
@@ -1161,7 +1161,7 @@ While connected:
   <title><![CDATA[No Title]]></title>
   <link>https://www.ecole.cube.fr/blog/notebooklm-des-notes-intelligentes-pour-un-travail-plus-efficace</link>
   <description><![CDATA[]]></description>
-  <pubDate>Tue, 15 Dec 2026 13:27:00 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 19:00:42 GMT</pubDate>
   <media:content url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df255ae28dfaca9ed92c_IA%20_%20NotebookLM%20_%20Des%20notes%20intelligentes%20pour%20un%20travail%20plus%20efficace.avif" medium="image" />
   <media:thumbnail url="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df255ae28dfaca9ed92c_IA%20_%20NotebookLM%20_%20Des%20notes%20intelligentes%20pour%20un%20travail%20plus%20efficace.avif" />
   <content:encoded><![CDATA[<img src="https://cdn.prod.website-files.com/69fcac57f136d6a76746d9c1/6b12df255ae28dfaca9ed92c_IA%20_%20NotebookLM%20_%20Des%20notes%20intelligentes%20pour%20un%20travail%20plus%20efficace.avif" /> ]]></content:encoded>
@@ -1527,58 +1527,58 @@ While connected:
   <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2025/01/ai-ia-circuit-2025-0001-150x79.jpg" /> <p>Le Club Consulting &amp; Coaching (C3) d’HEC Alumni publie, avec l’aide de plus de 50 dirigeants de cabinets de conseil, « ConseilIA : le nouvel âge du Conseil Augmenté ». Cet ouvrage décrypte la transformation ...</p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[Progress Software inclut des assistants de codage IA dans la dernière version de Telerik et Kendo UI]]></title>
-  <link>https://www.ia-news.fr/progress-software-inclut-des-assistants-de-codage-ia-dans-la-derniere-version-de-telerik-et-kendo-ui/</link>
+  <title><![CDATA[Synapse Développement révolutionne l’univers des chatbots avec sa technologie d’Evolutive Displayer]]></title>
+  <link>https://www.ia-news.fr/synapse-developpement-revolutionne-lunivers-des-chatbots-avec-sa-technologie-devolutive-displayer/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2024/05/Intelligence-artificielle-IA-AI-15-150x79.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2024/05/Intelligence-artificielle-IA-AI-15-150x79.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2024/05/Intelligence-artificielle-IA-AI-15-150x79.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2021/10/ia-reseau-blanc-150x75.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2021/10/ia-reseau-blanc-150x75.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2021/10/ia-reseau-blanc-150x75.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[Zoom : les agents IA imposent une nouvelle organisation du travail]]></title>
-  <link>https://www.ia-news.fr/zoom-les-agents-ia-imposent-une-nouvelle-organisation-du-travail/</link>
+  <title><![CDATA[Réussir son Projet Numérique en 2024 : Les Points Stratégiques]]></title>
+  <link>https://www.ia-news.fr/reussir-son-projet-numerique-en-2024-les-points-strategiques/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2026/06/visuel-zoom-article-1-150x102.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2026/06/visuel-zoom-article-1-150x102.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2026/06/visuel-zoom-article-1-150x102.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2021/10/digital-bleu-rose-150x75.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2021/10/digital-bleu-rose-150x75.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2021/10/digital-bleu-rose-150x75.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[1re édition du baromètre Digital Workplace par Experteam et Mozzaik 365]]></title>
-  <link>https://www.ia-news.fr/1re-edition-du-barometre-digital-workplace-par-experteam-et-mozzaik-365/</link>
+  <title><![CDATA[Pourquoi la transformation par l&rsquo;IA   nécessite un partenaire d&rsquo;un genre nouveau ?]]></title>
+  <link>https://www.ia-news.fr/pourquoi-la-transformation-par-lia-necessite-un-partenaire-dun-genre-nouveau/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2021/10/ia-user-digital-150x75.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2021/10/ia-user-digital-150x75.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2021/10/ia-user-digital-150x75.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2023/10/technologies-news-actualite-tete-ia-150x79.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2023/10/technologies-news-actualite-tete-ia-150x79.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2023/10/technologies-news-actualite-tete-ia-150x79.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[Snowflake place l’AI control plane au centre du passage à l’échelle des agents]]></title>
-  <link>https://www.ia-news.fr/snowflake-place-lai-control-plane-au-centre-du-passage-a-lechelle-des-agents/</link>
+  <title><![CDATA[Rubrik veut sécuriser le déploiement des agents IA sur AWS]]></title>
+  <link>https://www.ia-news.fr/rubrik-veut-securiser-le-deploiement-des-agents-ia-sur-aws/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2026/10/snowflake-visuel-article-1-150x84.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2026/10/snowflake-visuel-article-1-150x84.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2026/10/snowflake-visuel-article-1-150x84.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2026/07/visuel-rubrik-article-1-150x200.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2026/07/visuel-rubrik-article-1-150x200.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2026/07/visuel-rubrik-article-1-150x200.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[Thomas Tranier, ex-Orange Cyberdefense, rejoint Custocy pour dynamiser le marché NDR]]></title>
-  <link>https://www.ia-news.fr/thomas-tranier-ex-orange-cyberdefense-rejoint-custocy-pour-dynamiser-le-marche-ndr/</link>
+  <title><![CDATA[IA : sans cadre clair, pas de passage à l&rsquo;échelle]]></title>
+  <link>https://www.ia-news.fr/ia-sans-cadre-clair-pas-de-passage-a-lechelle/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2022/10/cyber-security-concept-2021-09-04-03-55-48-utc-150x90.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2022/10/cyber-security-concept-2021-09-04-03-55-48-utc-150x90.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2022/10/cyber-security-concept-2021-09-04-03-55-48-utc-150x90.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2024/03/Intelligence-artificielle-IA-AI-17-150x79.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2024/03/Intelligence-artificielle-IA-AI-17-150x79.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2024/03/Intelligence-artificielle-IA-AI-17-150x79.jpg" /> <p></p>]]></content:encoded>
 </item>
 <item>
-  <title><![CDATA[L’invisibilité algorithmique : le nouveau risque pour les entreprises]]></title>
-  <link>https://www.ia-news.fr/linvisibilite-algorithmique-le-nouveau-risque-pour-les-entreprises/</link>
+  <title><![CDATA[Les tokens dans l’IA expliqués simplement : comment les modèles comprennent le langage]]></title>
+  <link>https://www.ia-news.fr/les-tokens-dans-lia-expliques-simplement-comment-les-modeles-comprennent-le-langage/</link>
   <description><![CDATA[]]></description>
   <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-  <media:content url="https://www.ia-news.fr/wp-content/uploads/2024/01/donnee-algorithme-0-150x79.jpg" medium="image" />
-  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2024/01/donnee-algorithme-0-150x79.jpg" />
-  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2024/01/donnee-algorithme-0-150x79.jpg" /> <p></p>]]></content:encoded>
+  <media:content url="https://www.ia-news.fr/wp-content/uploads/2025/01/ai-ia-0002-150x79.jpg" medium="image" />
+  <media:thumbnail url="https://www.ia-news.fr/wp-content/uploads/2025/01/ai-ia-0002-150x79.jpg" />
+  <content:encoded><![CDATA[<img src="https://www.ia-news.fr/wp-content/uploads/2025/01/ai-ia-0002-150x79.jpg" /> <p></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
